@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>0円の家、本当はいくらかかるか — かくれ宿</title>
+<meta name="description" content="空き家を0円でもらうときの税金と、直すお金を、国や自治体の資料で調べました。家をもらいたい人にも、実家をどうするか迷っている人にも使える内容です。" />
+<!-- OGP / Twitter Card / favicon -->
+<!-- コラムは日本語のみ（英語版なし）。hreflang は ja / x-default だけにしている -->
+<link rel="canonical" href="https://kakureyado.pages.dev/articles/15-zero-yen-house" />
+<link rel="alternate" hreflang="ja" href="https://kakureyado.pages.dev/articles/15-zero-yen-house" />
+<link rel="alternate" hreflang="x-default" href="https://kakureyado.pages.dev/articles/15-zero-yen-house" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="かくれ宿" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:title" content="0円の家、本当はいくらかかるか — かくれ宿" />
+<meta property="og:description" content="空き家を0円でもらうときの税金と、直すお金を、国や自治体の資料で調べました。" />
+<meta property="og:url" content="https://kakureyado.pages.dev/articles/15-zero-yen-house" />
+<meta property="og:image" content="https://kakureyado.pages.dev/assets/ogp.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="0円の家、本当はいくらかかるか — かくれ宿" />
+<meta name="twitter:description" content="空き家を0円でもらうときの税金と、直すお金を、国や自治体の資料で調べました。" />
+<meta name="twitter:image" content="https://kakureyado.pages.dev/assets/ogp.png" />
+<meta name="theme-color" content="#faf9f6" />
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="../assets/logo.jpg" />
+
+<link rel="stylesheet" href="../assets/shared.css" />
+
+<template id="__bundler_thumbnail" data-bg-color="#7A9971">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#7A9971"/>
+    <text x="80" y="380" font-family="serif" font-size="72" fill="#F5F1E8">0円の家、本当はいくらかかるか</text>
+    <text x="80" y="450" font-family="serif" font-size="24" fill="#F5F1E8" letter-spacing="6" opacity="0.85">COLUMN 006 · ZERO-YEN HOUSE</text>
+  </svg>
+</template>
+
+<style>
+.article-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 540px;
+  background: #1a1a1a;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+}
+.article-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7) saturate(0.95); }
+.article-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0.6) 100%); }
+.article-hero .container { position: relative; z-index: 2; padding-bottom: 80px; padding-top: 140px; }
+.article-hero .meta {
+  font-family: var(--font-serif); font-size: 12px; letter-spacing: 0.35em;
+  display: flex; gap: 18px; align-items: center; margin-bottom: 28px;
+  color: rgba(255,255,255,0.85);
+}
+.article-hero .meta .sep { width: 4px; height: 4px; background: currentColor; border-radius: 50%; }
+.article-hero h1 {
+  font-family: var(--font-serif); font-weight: 500;
+  font-size: clamp(34px, 5.5vw, 64px);
+  line-height: 1.4; letter-spacing: 0.04em;
+  max-width: 860px; margin: 0 0 24px;
+}
+.article-hero .subtitle { font-family: var(--font-serif); font-size: clamp(15px, 1.8vw, 19px); color: rgba(255,255,255,0.85); max-width: 600px; line-height: 1.9; }
+
+.article-body { padding: 100px 0; max-width: 760px; margin: 0 auto; }
+.article-body .lead {
+  font-family: var(--font-serif); font-size: clamp(17px, 2vw, 21px);
+  line-height: 2.1; letter-spacing: 0.04em; color: var(--color-text);
+  margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--color-line);
+}
+.article-body h2 {
+  font-family: var(--font-serif); font-size: clamp(22px, 2.6vw, 30px);
+  margin: 80px 0 32px; line-height: 1.6; letter-spacing: 0.04em;
+  display: flex; align-items: baseline; gap: 18px;
+}
+.article-body h2::before {
+  content: attr(data-num); font-size: 13px; letter-spacing: 0.3em;
+  color: var(--color-forest); font-weight: 400; min-width: 32px;
+}
+.article-body p { font-size: 15px; line-height: 2.1; margin-bottom: 24px; color: var(--color-text); }
+.article-body figure { margin: 56px 0; }
+.article-body figure img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; }
+.article-body figcaption {
+  font-family: var(--font-serif); font-size: 12px; letter-spacing: 0.18em;
+  color: var(--color-text-mute); margin-top: 14px; padding-left: 14px;
+  border-left: 1px solid var(--color-line);
+}
+.article-body blockquote {
+  font-family: var(--font-serif); font-size: clamp(20px, 2.4vw, 26px);
+  line-height: 1.8; letter-spacing: 0.04em; margin: 64px 0;
+  padding: 0 0 0 32px; border-left: 2px solid var(--color-forest);
+  color: var(--color-text);
+}
+.article-body blockquote cite { display: block; font-family: var(--font-sans); font-size: 13px; font-style: normal; color: var(--color-text-mute); margin-top: 16px; letter-spacing: 0.1em; }
+
+.spec {
+  background: var(--color-bg-sub);
+  padding: 48px clamp(24px, 4vw, 56px);
+  margin: 80px 0;
+}
+.spec h3 { font-family: var(--font-serif); font-size: 14px; letter-spacing: 0.3em; margin: 0 0 28px; color: var(--color-text-mute); font-weight: 500; }
+.spec dl { margin: 0; display: grid; grid-template-columns: 140px 1fr; gap: 0; }
+.spec dt, .spec dd { padding: 14px 0; border-top: 1px solid var(--color-line); margin: 0; }
+.spec dt { font-family: var(--font-serif); font-size: 13px; letter-spacing: 0.18em; color: var(--color-text-mute); }
+.spec dd { font-size: 14px; line-height: 1.85; color: var(--color-text); }
+.spec dt:nth-of-type(1), .spec dd:nth-of-type(1) { border-top: 0; padding-top: 0; }
+@media (max-width: 540px) { .spec dl { grid-template-columns: 1fr; gap: 0; } .spec dt { padding-bottom: 4px; border-top: 1px solid var(--color-line); } .spec dd { padding-top: 4px; padding-bottom: 18px; border-top: 0; } }
+
+.article-cta {
+  background: var(--color-forest); color: var(--color-beige);
+  padding: 60px clamp(28px, 5vw, 60px); margin: 80px 0 0;
+  text-align: center;
+}
+.article-cta h3 { font-family: var(--font-serif); font-size: 22px; line-height: 1.7; color: var(--color-beige); margin: 0 0 14px; font-weight: 500; }
+.article-cta p { font-size: 14px; color: rgba(245, 241, 232, 0.8); margin-bottom: 28px; line-height: 1.95; }
+.article-cta .btn { background: var(--color-beige); color: var(--color-text); }
+.article-cta .btn:hover { background: #fff; }
+
+.next-article {
+  background: var(--color-bg-sub); padding: 80px 0; border-top: 1px solid var(--color-line);
+}
+.next-article .container { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+.next-article .label { font-family: var(--font-serif); font-size: 12px; letter-spacing: 0.3em; color: var(--color-text-mute); margin-bottom: 8px; display: block; }
+.next-article a.next-link { font-family: var(--font-serif); font-size: clamp(20px, 2.5vw, 28px); color: var(--color-text); display: flex; align-items: center; gap: 18px; line-height: 1.5; }
+.next-article a.next-link:hover { color: var(--color-forest); }
+.next-article .back { font-family: var(--font-serif); font-size: 13px; letter-spacing: 0.2em; color: var(--color-text-mute); border-bottom: 1px solid var(--color-line); padding-bottom: 4px; }
+.next-article .back:hover { color: var(--color-text); border-bottom-color: currentColor; }
+
+@media (max-width: 720px) {
+  .article-hero { height: 70vh; min-height: 420px; }
+  .article-hero .container { padding-bottom: 50px; padding-top: 100px; }
+  .article-body { padding: 60px 0; }
+}
+
+/* スマホで金額の列が画面の外に隠れないよう、この記事の表は画面の幅に収める */
+.article-body table.is-fit { min-width: 0; }
+.article-body .is-fit .amount { white-space: nowrap; }
+@media (max-width: 540px) {
+  .article-body table.is-cols3 { table-layout: fixed; }
+  .article-body .is-cols3 th, .article-body .is-cols3 td { padding: 10px 8px; }
+  .article-body .is-cols3 th:nth-child(1) { width: 30%; }
+  .article-body .is-cols3 th:nth-child(2) { width: 32%; }
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&amp;family=Noto+Serif+JP:wght@500;600&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/kakure.css?v=20261025-4" />
+</head>
+<body class="k-legacy">
+
+<a class="k-skip" href="#main">本文へ</a>
+<header class="k-header" id="siteHeader"><div class="k-header-in"><a class="k-logo" href="../index.html" aria-label="かくれ宿 ホームへ"><img class="logo-img" src="../assets/logo-warm.jpg" width="44" height="44" alt="" /><span class="k-logo-name">かくれ宿<small>古い家と、そこを営む人を訪ねて</small></span></a><nav class="k-nav" aria-label="主なメニュー"><a href="../features.html">特集</a><a href="../articles.html" aria-current="true">読みもの一覧</a><a href="../places.html">訪ねた宿と店</a><a href="../about.html">かくれ宿について</a><a href="../en/index.html" lang="en">EN</a></nav><a href="../contact.html" class="k-cta">取材・ご相談</a><button class="k-menu" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="siteMenu"><span class="k-bars" aria-hidden="true"></span><span class="k-menu-t">MENU</span></button></div></header>
+<div class="sitemap" id="siteMenu" role="dialog" aria-modal="true" aria-label="サイトメニュー"><div class="container sitemap-inner"><div class="sitemap-head"><a class="k-logo" href="../index.html" aria-label="かくれ宿 ホームへ"><img class="logo-img" src="../assets/logo-warm.jpg" width="44" height="44" alt="" /><span class="k-logo-name">かくれ宿<small>古い家と、そこを営む人を訪ねて</small></span></a><a class="sitemap-lang" href="../en/index.html">English</a><button type="button" class="sitemap-close">閉じる <span aria-hidden="true">×</span></button></div><div class="sitemap-groups"><div class="sitemap-group"><h2>読む・訪ねる</h2><p class="who">気になる話や場所から、どうぞ。</p><ul><li><a href="../index.html">トップページ</a></li><li><a href="../features.html">特集一覧</a></li><li><a href="../articles.html">読みもの一覧</a></li><li><a href="../places.html">訪ねた宿と店</a></li></ul></div><div class="sitemap-group"><h2>かくれ宿について</h2><p class="who">建物と、営む人の話を届けます。</p><ul><li><a href="../about.html">このメディアについて</a></li><li><a href="../index.html#newsletter">メルマガ登録</a></li></ul></div><div class="sitemap-group"><h2>宿・カフェを営む方へ</h2><p class="who">取材・撮影・掲載は無償です。</p><ul><li><a href="../for-owners.html">宿の価値向上サポート</a></li><li><a href="../contact.html">取材・掲載のご相談</a></li></ul></div><div class="sitemap-group"><h2>お問い合わせ・ご利用案内</h2><p class="who"></p><ul><li><a href="../contact.html">お問い合わせ</a></li><li><a href="../privacy.html">プライバシーポリシー</a></li><li><a href="../tokushoho.html">特定商取引法に基づく表記</a></li></ul></div></div><div class="sitemap-foot"><p>全国の古民家の宿とカフェを訪ね、建物と、そこを営む人の話を届けます。</p><div class="social-icons"><a class="social-icon" href="https://www.instagram.com/kakure_yado" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a class="social-icon" href="https://www.facebook.com/share/1cBxZJMGCn/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3h-3a4 4 0 0 0-4 4v4H8v4h3v7h4v-7h3l1-4h-4V7h3z"/></svg></a><a class="social-icon" href="https://note.com/kakure_yado" aria-label="note" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V5h8a6 6 0 0 1 6 6v9M5 9h7v11"/></svg></a></div></div></div></div>
+<main id="main">
+<section class="article-hero is-text">
+  <div class="container">
+    <div class="meta">
+      <span>宿を営む人の調べもの 06</span><span class="sep"></span>
+      <span>空き家・お金</span><span class="sep"></span>
+      <span>2026.12</span>
+    </div>
+    <h1>0円の家、本当はいくらかかるか</h1>
+    <p class="subtitle">空き家を0円でもらうときの税金と、直すお金を、国や自治体の資料で調べました。</p>
+  </div>
+</section>
+
+<article class="article-body container">
+<p class="lead">「0円で譲ります」という家が、自治体の空き家バンクにも載るようになりました。とはいえ、家の値段が0円でも、お金はかかります。いくら用意しておけばいいのか、国と自治体の資料を読んで整理しました。家をもらいたい人にも、実家をどうするか迷っている人にも使える内容です。</p>
+
+<h2 data-num="01">先に結論</h2>
+<p>評価額が300万円の土地と家を個人からもらうと、税金は合わせて31万円ほどになります。条件を単純にした計算例です。</p>
+<p>もっと大きいのは、直すお金です。国の資料では、耐震改修に224万円ほどという例があります。古民家の再生は、10年以上前の資料で1,200万〜3,000万円が目安とされています。</p>
+<p>もらうかどうかを決める前に、評価額と家の傷みの2つを確かめてください。</p>
+
+<h2 data-num="02">表で見る、0円の家にかかるお金</h2>
+<p>税金は、評価額300万円（宅地200万円・住宅100万円）を個人からもらった場合の例です。</p>
+<div class="table-wrap"><table class="is-fit is-cols3"><thead><tr><th>何のお金か</th><th>いつ</th><th>金額の目安</th></tr></thead><tbody>
+<tr><td>贈与税</td><td>もらった翌年</td><td>19万円（例）</td></tr>
+<tr><td>登録免許税</td><td>名義を変える登記のとき</td><td>6万円（例）</td></tr>
+<tr><td>不動産取得税</td><td>取得したあと、県税事務所などから通知が届いたとき</td><td>6万円（例）</td></tr>
+<tr><td>登記などを頼む費用</td><td>手続きのとき</td><td>見積もりで確認</td></tr>
+<tr><td>片付け</td><td>住む前・直す前</td><td>見積もりで確認</td></tr>
+<tr><td>直すお金</td><td>住む前</td><td>耐震改修で224万円ほどの例。古民家の再生は1,200万〜3,000万円が目安（10年以上前の資料）</td></tr>
+<tr><td>固定資産税</td><td>毎年</td><td>標準の税率は1.4%</td></tr>
+</tbody></table></div>
+<p>0円の物件を紹介している自治体も、費用のことを書いています。石川県白山市は、物件価格は0円でも「登記費用、各種税金、その他費用がかかります」と案内しています。兵庫県西脇市では、取引にかかる費用は原則としてすべて、もらう側の負担です。</p>
+
+<h2 data-num="03">もらうときの税金</h2>
+<p>計算のもとになるのは、おもに固定資産税の評価額です。持ち主のところに毎年届く課税明細書に、「価格」や「評価額」として載っています。</p>
+
+<h3>贈与税：110万円を超えた分にかかります</h3>
+<p>個人から財産をもらうと、贈与税の対象になります。1年間にもらった財産の合計から110万円を引き、残った額に税率をかけます。合計が110万円以下なら、贈与税はかかりません。</p>
+<p>その年にほかの贈与がなく、評価額が300万円なら、110万円を引いて190万円。税率は10%なので、19万円です。</p>
+<p>もらった翌年の2月1日から3月15日までに、自分で申告して納めます。</p>
+<p>ここで使う家の評価額は、固定資産税の評価額と同じです。土地は、路線価（道路ごとに決められた1㎡あたりの価格）か、固定資産税の評価額に一定の倍率をかける方法で計算します。そのため、土地は課税明細書の金額と変わることがあります。</p>
+<p>値段が0円でも、評価額まで低いとは限りません。国土交通省のサイトに載っている0円物件の事業報告書では、評価額が500万円を超える物件もあったとされています。国税庁の計算例では、500万円をもらったときの贈与税は、一般税率で53万円です。</p>
+<p>会社などの法人からもらう場合は、贈与税でなく所得税がかかります。計算の仕方が変わるので、先に税務署で確かめてください。</p>
+
+<h3>登録免許税：名義を変える登記にかかります</h3>
+<p>登録免許税は、家や土地の名義を変える登記のときに納める税金です。贈与の場合は、土地も建物も評価額の2%です。300万円なら6万円になります。</p>
+<p>登記を司法書士に頼むなら、報酬が別にかかります。金額は事務所ごとに違うので、見積もりを取ってください。</p>
+
+<h3>不動産取得税：0円でもかかります</h3>
+<p>不動産取得税は、土地や家を手に入れた人に、都道府県が課す税金です。千葉県は、有償か無償かに関係なくかかると説明しています。</p>
+<p>税率は、土地と住宅が3%。宅地は、評価額を半分にして計算します。宅地200万円と住宅100万円なら、3万円ずつで合わせて6万円です。</p>
+<p>取得から60日以内に登記を申請しないときは、県税事務所への申告が要ります（千葉県の場合）。</p>
+<p>この税率と宅地の計算は、2027年3月31日までに取得した場合のものです。3年延ばす案が、2026年12月に決まった与党の税制改正大綱に入っています。4月以降にもらう予定の人は、都道府県の窓口で確かめてください。</p>
+
+<h3>実家を相続する場合は、税金が変わります</h3>
+<p>親から相続した家は、贈与とは扱いが違います。登録免許税は評価額の0.4%で、不動産取得税はかかりません。300万円の家なら、登録免許税は1万2,000円です。</p>
+<p>贈与税の代わりに、相続税の対象になります。相続税がかかるかどうかは、財産全体の額で変わります。生きているうちにもらうか、相続するかを迷ったら、税理士に相談してから決めてください。</p>
+
+<h2 data-num="04">住む前の、片付け</h2>
+<p>古い家には、家具や道具が残っていることがあります。国土交通省の令和6年の調査では、空き家を貸す・売るつもりの持ち主のうち37.4%が、課題に「家財などの処理」を挙げました。</p>
+<p>片付けの費用は、公式の資料では全国の目安を見つけられませんでした。物の量や、家の前まで車が入れるかで変わります。</p>
+<p>自治体の補助が使える場合もあります。静岡市は、市の空き家情報バンクに登録した住宅の片付け費用の半分を、20万円まで補助しています。東京都は、都内の空き家の家財整理について、費用の半分を5万円までです。どちらも空き家の持ち主向けで、条件があります。譲ってもらう前に、持ち主と一緒に確かめてください。</p>
+<p>国民生活センターは、片付けの業者を選ぶとき、複数の会社から見積もりを取るよう勧めています。作業のあとで見積もりの2倍の額を請求された相談もあったそうです。</p>
+<p>もらう側なら、「残っている物を誰が片付けるか」を、譲り受ける前に書面で決めておくと安心です。</p>
+
+<h2 data-num="05">直すお金</h2>
+<p>同じ調査では、空き家の約2割に、構造の不具合がありました。柱や床が傾いている、雨漏りで天井裏がひどく傷んでいる、といった状態です。1950年以前に建った空き家では、約4割にのぼります。</p>
+<p>直す費用の目安を、国土交通省の資料から抜き出しました。</p>
+<div class="table-wrap"><table class="is-fit"><thead><tr><th>直すところ</th><th>費用の目安</th></tr></thead><tbody>
+<tr><td>瓦屋根の交換</td><td class="amount">70万〜120万円</td></tr>
+<tr><td>お風呂（システムバス）の交換</td><td class="amount">60万〜150万円</td></tr>
+<tr><td>キッチン（I型）の交換</td><td class="amount">40万〜80万円</td></tr>
+<tr><td>トイレ全体の改装</td><td class="amount">20万〜100万円</td></tr>
+<tr><td>柱や梁などの骨組み以外を全面リフォーム</td><td class="amount">500万〜2,500万円</td></tr>
+<tr><td>古民家の再生</td><td class="amount">1,200万〜3,000万円</td></tr>
+</tbody></table></div>
+<p>2011年の資料にも同じ金額が載っている、10年以上前の参考の金額です。工務店など約40社への調査をもとにしています。今の金額とは差があるはずなので、だいたいの大きさをつかむために使ってください。</p>
+<p>地震への備えも見ておきたいところです。1981年5月以前に建った家は新しい耐震基準を満たしていないと、国土交通省の補助事業のサイトは説明しています。築50年・2階建て・約100㎡の木造住宅では、耐震改修に224万円ほどかかる例があります。</p>
+<p>もらう前に、建築士や工務店と一緒に家を見て、直す所と費用を書き出してもらいましょう。屋根・床下・水まわりは、見た目だけでは傷みがわかりません。</p>
+<p>市町村によっては、空き家の改修や耐震改修に補助があります。補助には、契約の前に申し込む決まりのものもあります。見積もりを取るときに、役所にも相談してください。</p>
+<!-- PR枠：リフォームの見積もり（未使用） -->
+
+<h2 data-num="06">持っている間のお金</h2>
+<p>家と土地を持つと、固定資産税が毎年かかります。標準の税率は1.4%です。市町村によって税率が違うことや、都市計画税が加わることもあります。</p>
+<p>住宅が建っている土地は、200㎡までの部分なら、税金のもとになる額が6分の1になります。ただし、手入れをせずに放っておくと、この軽減がなくなることがあります。市町村から「管理不全空家」や「特定空家」として勧告を受けた場合です。</p>
+
+<h2 data-num="07">使わないなら、手放す道もあります</h2>
+<p>実家に住む予定がなく、直すお金も出せない。そんなときは、傷みが進む前に手放すのも一つの方法です。道はおもに3つあります。</p>
+<p><strong>売る</strong><br />
+不動産会社に査定を頼み、売れる値段を確かめます。古い家が建ったままでも、買い手がつくことはあります。場所や傷みによっては、値段がつかないこともあります。査定の額は会社によって違うので、比べて決めてください。</p>
+<!-- PR枠：家の査定（未使用） -->
+<p><strong>空き家バンクに載せる</strong><br />
+市町村が、空き家を使いたい人との間をつなぐ仕組みです。高知県中土佐町や西脇市、白山市のように、0円で譲りたい家を扱うところもあります。</p>
+<p><strong>直接もらってもらう</strong><br />
+近所の人や知り合いに譲る方法です。相手に贈与税がかかる場合があるので、評価額を先に伝えます。あとで困らないように、契約書と登記も済ませておきます。</p>
+<p>相続した家で、名義が前の代のままになっていることもあります。その場合は、先に相続の登記が必要です。早めに法務局か司法書士に相談してください。</p>
+<p>解体して土地だけにする道もあります。費用は、公式の資料どうしでも金額の開きが大きかったので、この記事には載せません。建物を見てもらい、見積もりで確かめてください。</p>
+
+<h2 data-num="08">僕たちの見立て</h2>
+<p>0円の家は、お金をかけて直す覚悟がある人に向いています。税金を払えるかより、そのあとの修理代を出せるかで決めるのがいいと思います。</p>
+<p>僕たちなら、次の順番で進めます。</p>
+<ol>
+<li>課税明細書を見せてもらい、評価額を確かめる</li>
+<li>建築士や工務店と家を見て、直す費用の見積もりを取る</li>
+<li>残っている物と、登記の費用を誰が負担するか決める</li>
+<li>税金を計算し、1年目に出ていくお金を合計する</li>
+</ol>
+<p>見積もりが予算を超えたら、もらわない。そう決めてから見に行くと、値段の0円に引っぱられずに考えられます。</p>
+<p>千葉県市原市の「On Re.cafe」は、10年空き家だった家を直したカフェです。持ち主に手紙を書くところから始まった話を、<a href="09-onre-cafe.html">取材記事</a>で紹介しています。</p>
+<p>直した家を宿にしたい人は、許可や届出も要ります。手続きの違いは<a href="14-ryokan-or-minpaku.html">空き家を宿に。旅館業と民泊の違い</a>にまとめました。</p>
+
+<div class="spec"><h3>この記事のまとめ</h3><dl>
+<dt>もらうときの税金</dt><dd>評価額300万円なら、合わせて31万円ほど（単純にした例）</dd>
+<dt>直すお金</dt><dd>耐震改修で224万円ほどの例。古民家の再生は1,200万〜3,000万円が目安（10年以上前の資料）</dd>
+<dt>毎年のお金</dt><dd>固定資産税。標準の税率は1.4%</dd>
+<dt>もらう前に見るもの</dt><dd>課税明細書の評価額と、家の傷み</dd>
+<dt>相談先</dt><dd>税金は税務署・税理士、登記は法務局・司法書士、補助と空き家バンクは市町村</dd>
+</dl></div>
+
+<h3>31万円の計算の前提</h3>
+<ul>
+<li>個人から個人への贈与で、その年にほかの贈与がない場合です。</li>
+<li>評価額は、宅地200万円と住宅100万円の、合わせて300万円としました。</li>
+<li>贈与税の土地の評価も、固定資産税の評価額と同じ額とみなしています。</li>
+<li>軽減や免除の手続きは入れていません。使えるものがあれば、税金はもっと少なくなることがあります。</li>
+</ul>
+
+<div class="sources"><h3>参考にした資料</h3><ul>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4402.htm" target="_blank" rel="noopener">国税庁「No.4402 贈与税がかかる場合」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4408.htm" target="_blank" rel="noopener">国税庁「No.4408 贈与税の計算と税率（暦年課税）」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4602.htm" target="_blank" rel="noopener">国税庁「No.4602 土地家屋の評価」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm" target="_blank" rel="noopener">国税庁「No.7191 登録免許税の税額表」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_17.html" target="_blank" rel="noopener">総務省「不動産取得税」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_08.html" target="_blank" rel="noopener">総務省「固定資産税の概要」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.soumu.go.jp/main_content/001107658.pdf" target="_blank" rel="noopener">総務省「令和9年度地方税制改正（案）について」（PDF）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.pref.chiba.lg.jp/zeimu/aramashi/shurui/fudousan.html" target="_blank" rel="noopener">千葉県「不動産取得税」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.mlit.go.jp/jutakukentiku/house/content/001907478.pdf" target="_blank" rel="noopener">国土交通省「令和6年空き家所有者実態調査結果」（PDF）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.mlit.go.jp/common/001023470.pdf" target="_blank" rel="noopener">国土交通省「部位別リフォーム費用一覧」（PDF）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.mlit.go.jp/common/000145917.pdf" target="_blank" rel="noopener">国土交通省「リフォームの内容と価格について」（PDF・2011年）</a>（確認日：2026年12月）</li>
+<li><a href="https://taishin-kaishu.mlit.go.jp/" target="_blank" rel="noopener">「住まいの耐震化」（国土交通省の補助事業のサイト）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.mlit.go.jp/jutakukentiku/house/content/001753652.pdf" target="_blank" rel="noopener">国土交通省「『空家法』と『2023改正空家法』」（PDF）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.mlit.go.jp/jutakukentiku/house/content/001403535.pdf" target="_blank" rel="noopener">0円都市開発合同会社「空き家物件の無償譲渡（0円物件）取引における課題整理および、取引手法の検証・確立事業」（国土交通省サイト掲載・PDF）</a>（確認日：2026年12月）</li>
+<li><a href="https://www.city.hakusan.lg.jp/machi/akiya/1017996.html" target="_blank" rel="noopener">白山市「お譲り物件」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.city.nishiwaki.lg.jp/iju/wakeari_0en_bukken/index.html" target="_blank" rel="noopener">西脇市「訳あり☆0円物件」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=876" target="_blank" rel="noopener">中土佐町「中土佐町0円空き家バンク」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.city.shizuoka.lg.jp/s7345/s013030.html" target="_blank" rel="noopener">静岡市「静岡市空き家片付け事業補助金」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/hojo/kaitai_seiri" target="_blank" rel="noopener">東京都「東京都空き家家財整理・解体促進事業」</a>（確認日：2026年12月）</li>
+<li><a href="https://www.kokusen.go.jp/news/data/n-20180719_1.html" target="_blank" rel="noopener">国民生活センター「こんなはずじゃなかった！遺品整理サービスでの契約トラブル」</a>（確認日：2026年12月）</li>
+</ul></div>
+
+<p class="article-note">この記事は、上の公的な資料をもとに僕たちがまとめた一般的な説明です。税金の額や使える制度は、人と物件によって変わります。手続きの前に、税務署・税理士・司法書士・市町村の窓口で確かめてください。（執筆：2026年12月）</p>
+</article>
+
+<section class="next-article">
+  <div class="container">
+    <div>
+      <span class="label">MORE</span>
+      <a class="next-link" href="../articles.html">記事一覧を見る <span>→</span></a>
+    </div>
+    <a class="back" href="../index.html">← トップへ戻る</a>
+  </div>
+</section>
+
+</main>
+<footer class="k-footer"><div class="k-wrap"><div class="k-footer-social" aria-label="SNS"><a href="https://www.instagram.com/kakure_yado" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/share/1cBxZJMGCn/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3h-3a4 4 0 0 0-4 4v4H8v4h3v7h4v-7h3l1-4h-4V7h3z"/></svg><span>Facebook</span></a><a href="https://note.com/kakure_yado" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V5h8a6 6 0 0 1 6 6v9M5 9h7v11"/></svg><span>note</span></a><a href="../index.html#newsletter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="M2 5l10 8L22 5"/></svg><span>メールマガジン</span></a></div><div class="k-footer-bottom"><ul class="k-footer-links"><li><a href="../features.html">特集</a></li><li><a href="../articles.html">読みもの一覧</a></li><li><a href="../places.html">訪ねた宿と店</a></li><li><a href="../about.html">かくれ宿について</a></li><li><a href="../for-owners.html">宿を営む方へ</a></li><li><a href="../contact.html">お問い合わせ</a></li><li><a href="../privacy.html">プライバシーポリシー</a></li><li><a href="../tokushoho.html">特定商取引法に基づく表記</a></li></ul><div class="k-footer-brand"><p class="k-copy">© 2026 かくれ宿<br>All rights reserved.</p><a class="k-logo" href="../index.html" aria-label="かくれ宿 ホームへ"><img class="logo-img" src="../assets/logo-warm.jpg" width="48" height="48" alt="かくれ宿" /></a></div></div></div></footer>
+
+<script>
+(function(){
+  var header = document.getElementById('siteHeader');
+  function up(){ var y = window.scrollY||0; header.classList.toggle('is-scrolled', y>20); header.classList.toggle('is-hero', y < 400); }
+  up(); window.addEventListener('scroll', up, {passive:true});
+})();
+</script>
+<script src="../assets/menu.js"></script>
+</body>
+</html>
